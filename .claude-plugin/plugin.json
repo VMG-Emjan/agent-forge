@@ -1,0 +1,10 @@
+{
+  "name": "agent-forge",
+  "version": "0.1.0",
+  "description": "Turnkey agent framework installer for Claude Code. Analyzes any project, designs a tailored multi-agent system (PLAN), installs it (APPLY), and audits it (AUDIT). Built for agencies and consultants who set up agent systems on client projects.",
+  "author": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  },
+  "keywords": ["agents", "framework", "scaffolding", "multi-agent", "consulting"]
+}

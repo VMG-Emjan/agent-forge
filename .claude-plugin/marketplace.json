@@ -1,0 +1,14 @@
+{
+  "name": "agent-forge-marketplace",
+  "owner": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  },
+  "plugins": [
+    {
+      "name": "agent-forge",
+      "source": "./",
+      "description": "Turnkey agent framework installer: discover, design, install, and audit tailored multi-agent systems on any Claude Code project."
+    }
+  ]
+}
